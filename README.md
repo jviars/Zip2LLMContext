@@ -14,8 +14,9 @@
 
 <img width="1785" height="973" alt="image" src="https://github.com/user-attachments/assets/f203da3c-e4ef-4935-9e1e-44377b6621a7" />
 
-### DEMO
-(May take a while, if no one has recently opened it.): https://zip2llmcontext.onrender.com
+### DEMO (May take a while to load): 
+
+https://zip2llmcontext.onrender.com
 ---
 
 ## 🎯 What is Zip2LLMContext?
