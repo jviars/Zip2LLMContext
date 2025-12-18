@@ -1,0 +1,12 @@
+services:
+  zip2context:
+    build: .
+    container_name: zip2context-app
+    restart: unless-stopped
+    ports:
+      # Map Host Port 5700 -> Container Port 5700
+      - "5700:5700"
+    environment:
+      - NODE_ENV=production
+      # Redundant but good for clarity: ensure app knows its port
+      - PORT=5700
