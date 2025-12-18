@@ -14,7 +14,8 @@
 
 <img width="1785" height="973" alt="image" src="https://github.com/user-attachments/assets/f203da3c-e4ef-4935-9e1e-44377b6621a7" />
 
-DEMO (May take a while, if no one has recently opened it.): https://zip2llmcontext.onrender.com
+### DEMO
+(May take a while, if no one has recently opened it.): https://zip2llmcontext.onrender.com
 ---
 
 ## 🎯 What is Zip2LLMContext?
@@ -247,11 +248,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
----
-
-## 📝 License
-
-This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
@@ -294,16 +290,6 @@ PORT=3001 npm run dev
 
 For more detailed Docker troubleshooting, see [DOCKER.md](DOCKER.md).
 
----
-
-## 🗺️ Roadmap
-
-- [ ] Support for additional file formats (tar.gz, rar)
-- [ ] Batch processing of multiple repositories
-- [ ] Custom filtering rules and templates
-- [ ] Integration with more AI platforms
-- [ ] CLI version for automation
-- [ ] Browser extension
 
 ---
 
